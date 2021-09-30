@@ -1,13 +1,13 @@
 Welcome to the Scraping_Nlp_QAs wiki!
+# A Python code to web-scrape NLP interview questions and answers
 
-# How to scrape NLP Q&As from a website?
 
 Scraping data from websites has never been easier. Today, we are going to extract NLP interview Q&As from a website. This kind of scraped data could be used as a cheat sheet for future job interviews or as a dataset to train a chatbot that speaks NLP !
 ## Libraries used for Web scraping
 As we all know, python offers a variety of libraries that help access websites’ content, extract their data and save it to the format of your choice.  In this article, we will be using the following libraries : 
-**Requests ** :  requests is a library used to request access to the website’s content.
-**Beautifulsoup** :  bs4 is a package for parsing HTML and XML documents and extracting their data
-**Pandas **: Pandas is used to structure the extracted data and store it to many formats.
+* **Requests ** :  requests is a library used to request access to the website’s content.
+* **Beautifulsoup** :  bs4 is a package for parsing HTML and XML documents and extracting their data
+* **Pandas **: Pandas is used to structure the extracted data and store it to many formats.
 ## Finding the right data sources
 While choosing the website that contains useful data for any type of project, the first question we need to ask ourselves should be : 
 **Is it legal to scrape data from this website ? **
