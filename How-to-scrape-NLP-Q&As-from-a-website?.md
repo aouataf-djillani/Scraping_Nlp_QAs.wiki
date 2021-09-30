@@ -13,7 +13,7 @@ While choosing the website that contains useful data for any type of project, th
 **Is it legal to scrape data from this website ? **
 Here, we are going to scrape  « Machine Learning Interviews website » to extract the questions, and answers in NLP interviews. The URL for this page is : https://machinelearninginterview.com/natural-language-processing-interview-questions/  
 It is very important to check Whether this website allows data scraping or not. This type of information is found in the website’s “robots.txt” file. All we  need to do is append “/robots.txt” to the URL of the website we want to scrape. 
-After that, we can inspect the web page to see, under which HTML tag the data we want to scrape is nested by right clicking on the element and then clicking on “Inspect”. In our case, the questions are nested in the <a> tag and the answers are inside the <div> tag. Both div and a are nested in <li>. 
+After that, we can inspect the web page to see, under which HTML tag the data we want to scrape is nested by right clicking on the element and then clicking on “Inspect”. In our case, the questions are nested in the a tag and the answers are inside the div tag. Both div and a are nested in li tag. 
 
 
 Running our code will create a CSV file named « nlpqa.csv » that contains our scraped data 
